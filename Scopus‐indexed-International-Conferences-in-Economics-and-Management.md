@@ -1,8 +1,10 @@
-CITA:
+**CITA:**
 - Estimated Submission Deadline: January-February
 - Website: https://cita-conf.org/
-RIVF
+
+**RIVF:**
 - Estimated Submission Deadline: August
-IMCOM
+
+**IMCOM:**
 - Estimated Submission Deadline: September
 - Website: https://imcom.org
