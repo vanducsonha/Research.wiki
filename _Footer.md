@@ -1,4 +1,4 @@
-VAN DUC SON HA
+## **VAN DUC SON HA**
 > * Lecturer, E-commerce Department (Faculty of Information Systems)`
 > * University of Information Technology
 > * Vietnam National University Ho Chi Minh City
