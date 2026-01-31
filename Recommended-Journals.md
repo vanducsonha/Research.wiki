@@ -9,3 +9,8 @@
 
 **Scimagojr:**
 * [SCImago Journal & Country Rank](https://www.scimagojr.com/journalrank.php)
+
+
+## Chrome extension to display rankings and h-index for academic journals next to Google Scholar search results: 
+* [Rapid Journal Quality Check](https://chromewebstore.google.com/detail/mfkbhgdamgfcifnhcdebfahkgnbkagmo?utm_source=item-share-cb
+)
